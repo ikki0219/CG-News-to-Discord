@@ -318,7 +318,7 @@
       ],
       "etag": "W/\"36b0-661f4a980df1e\"",
       "modified": "Sun, 06 Dec 2026 10:35:03 GMT",
-      "last_checked": "2026-12-06T13:50:39.292900+00:00",
+      "last_checked": "2026-12-06T21:41:18.985102+00:00",
       "initialized": true
     },
     "https://3dnchu.com/feed/": {
@@ -497,7 +497,7 @@
         "https://3dnchu.com/?p=1070746"
       ],
       "modified": "Sat, 05 Dec 2026 05:59:16 GMT",
-      "last_checked": "2026-12-06T13:50:45.203931+00:00",
+      "last_checked": "2026-12-06T21:41:20.167344+00:00",
       "initialized": true
     },
     "https://www.cgchannel.com/feed/": {
@@ -657,7 +657,7 @@
         "https://www.cgchannel.com/?p=180758"
       ],
       "modified": "Thu, 3 Dec 2026 22:11:22 GMT",
-      "last_checked": "2026-12-06T13:50:45.619738+00:00",
+      "last_checked": "2026-12-06T21:41:21.163939+00:00",
       "initialized": true
     },
     "https://80.lv/feed/": {
@@ -1064,7 +1064,7 @@
         "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library/"
       ],
       "etag": "W/\"2b96-r1rPOXqf1125H3ENfjbGdEBIqFA\"",
-      "last_checked": "2026-12-06T13:50:46.213784+00:00",
+      "last_checked": "2026-12-06T21:41:21.643277+00:00",
       "initialized": true
     },
     "https://www.4gamer.net/rss/index.xml": {
@@ -1470,15 +1470,13 @@
         "https://www.4gamer.net/games/991/G999110/20261206009/",
         "https://www.4gamer.net/games/954/G095433/20261206013/"
       ],
-      "etag": "\"141d0-661f184bd7215-gzip\"",
-      "modified": "Sun, 06 Dec 2026 06:50:02 GMT",
-      "last_checked": "2026-12-06T13:50:47.214162+00:00",
+      "etag": "\"141d0-661f77f5b3020-gzip\"",
+      "modified": "Sun, 06 Dec 2026 13:58:01 GMT",
+      "last_checked": "2026-12-06T21:41:22.772837+00:00",
       "initialized": true
     },
     "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": {
       "seen": [
-        "https://game.watch.impress.co.jp/docs/news/2156465.html?ref=rss",
-        "https://game.watch.impress.co.jp/docs/preview/2156483.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2156295.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2154692.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/kikaku/2156517.html?ref=rss",
@@ -1876,16 +1874,17 @@
         "https://game.watch.impress.co.jp/docs/news/2161371.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/interview/2162267.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2161378.html?ref=rss",
-        "https://game.watch.impress.co.jp/docs/kikaku/2161272.html?ref=rss"
+        "https://game.watch.impress.co.jp/docs/kikaku/2161272.html?ref=rss",
+        "https://game.watch.impress.co.jp/docs/news/2162147.html?ref=rss",
+        "https://game.watch.impress.co.jp/docs/news/2161382.html?ref=rss"
       ],
-      "etag": "\"6b15661c-64e2\"",
-      "modified": "Sun, 06 Dec 2026 13:41:48 GMT",
-      "last_checked": "2026-12-06T13:50:47.945591+00:00",
+      "etag": "\"6b15d447-6534\"",
+      "modified": "Sun, 06 Dec 2026 21:31:51 GMT",
+      "last_checked": "2026-12-06T21:41:23.632313+00:00",
       "initialized": true
     },
     "https://www.inside-games.jp/rss20/index.rdf": {
       "seen": [
-        "https://www.inside-games.jp/article/2026/11/29/191745.html",
         "https://www.inside-games.jp/article/2026/11/29/191746.html",
         "https://www.inside-games.jp/article/2026/11/29/191747.html",
         "https://www.inside-games.jp/article/2026/11/29/191748.html",
@@ -2284,9 +2283,10 @@
         "https://www.inside-games.jp/article/2026/12/06/192185.html",
         "https://www.inside-games.jp/article/2026/12/06/192186.html",
         "https://www.inside-games.jp/article/2026/12/06/192188.html",
-        "https://www.inside-games.jp/article/2026/12/06/192189.html"
+        "https://www.inside-games.jp/article/2026/12/06/192189.html",
+        "https://www.inside-games.jp/article/2026/12/07/192190.html"
       ],
-      "last_checked": "2026-12-06T13:50:48.971146+00:00",
+      "last_checked": "2026-12-06T21:41:24.837813+00:00",
       "initialized": true
     },
     "https://www.gamespark.jp/rss20/index.rdf": {
@@ -2692,7 +2692,7 @@
         "http://www.gamespark.jp/article/2026/12/06/175745.html",
         "http://www.gamespark.jp/article/2026/12/06/175746.html"
       ],
-      "last_checked": "2026-12-06T13:50:51.256597+00:00",
+      "last_checked": "2026-12-06T21:41:25.761397+00:00",
       "initialized": true
     },
     "https://automaton-media.com/feed/": {
@@ -3100,12 +3100,11 @@
       ],
       "etag": "W/\"b32ffc35b98cbfa8618f27503374ca0c\"",
       "modified": "Sun, 06 Dec 2026 10:27:52 GMT",
-      "last_checked": "2026-12-06T13:50:51.557306+00:00",
+      "last_checked": "2026-12-06T21:41:25.871442+00:00",
       "initialized": true
     },
     "https://news.denfaminicogamer.jp/feed": {
       "seen": [
-        "https://news.denfaminicogamer.jp/news/2611253f",
         "https://news.denfaminicogamer.jp/news/2611262o",
         "https://news.denfaminicogamer.jp/news/2611262m",
         "https://news.denfaminicogamer.jp/news/261126d",
@@ -3504,11 +3503,12 @@
         "https://news.denfaminicogamer.jp/news/261206m",
         "https://news.denfaminicogamer.jp/news/261206n",
         "https://news.denfaminicogamer.jp/news/261206o",
-        "https://news.denfaminicogamer.jp/news/261206p"
+        "https://news.denfaminicogamer.jp/news/261206p",
+        "https://news.denfaminicogamer.jp/news/261206q"
       ],
-      "etag": "W/\"c1a4beb3ab959ea1583a57eecd751392\"",
-      "modified": "Sun, 06 Dec 2026 13:02:33 GMT",
-      "last_checked": "2026-12-06T13:50:52.927974+00:00",
+      "etag": "W/\"c9e68642cfeab9c70a4956c9b92f5445\"",
+      "modified": "Sun, 06 Dec 2026 14:35:14 GMT",
+      "last_checked": "2026-12-06T21:41:27.906288+00:00",
       "initialized": true
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCt09C9DPSuOGpHoitbcyCIQ": {
@@ -3599,14 +3599,11 @@
         "yt:video:Huu2DsSc4Ok",
         "yt:video:Q2sddVG_Eek"
       ],
-      "last_checked": "2026-12-06T13:50:53.058982+00:00",
+      "last_checked": "2026-12-06T21:41:28.118723+00:00",
       "initialized": true
     },
     "https://news.google.com/rss/search?q=%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD&hl=ja&gl=JP&ceid=JP:ja": {
       "seen": [
-        "CBMiO0FVX3lxTE5hSFoyZWZJZ2t0V0VKaVRJcWRUeDlZUDhETExDX2tvQWNYZXptSThEWkpWNlZudHZZbWFj",
-        "CBMiRkFVX3lxTE1QSU5zUFhJUG93Yk1rMWVnamttZ3Q2VHdCVUtMMXNyUVRiRlo1RzQ5b01YQ0daamRUa21XSmJBTWNLc185U1E",
-        "CBMiVEFVX3lxTFBMU3plN3dLVzU3TkgySjZhSHdFaWhNVWhiSW5QUjFjY1VIOWJUeGM5bGdsbkVaYV9yeFRwQ2dfSTBsMnBHaTEzWjl5MktWbHh6N3pQUQ",
         "CBMiakFVX3lxTE42bThnSjNhaHBGb0ExVVFVWFZ1MXJEWjJyVTBGMkV3TzYwTjlfVzNaVUdHU2d3WkwwenFpT24wOE5iWnpiUURKb09UMXZZU2lfUmJ0Z3pWT0hPTzNlZXZ2TE9uZzFwVjVzSFE",
         "CBMiXEFVX3lxTE9nYTFwWTNvV09MbThoVnR6UW1PdDY5dVhZeFRpcjZjWkpSZWJtb3NsOTczU05Ib3FlMmkwV0pIdXkzVy1uMUw1VXNYb2NXY1hWM1o3QzBxZDlPRUU5",
         "CBMiXEFVX3lxTFBQbFNubzU4LUJydldGX3cyeTlKTW5BRVV1UnQxUUl1Z0R0TUpJdFVTc0FBUmMySzEyV0UxMnNZOVdtaFZVMFFDaXU0SkZvN1Z2OFlkeDJfcXNOTDU5",
@@ -4003,9 +4000,12 @@
         "CBMiZkFVX3lxTE5UOGd6X3pFNksyNnNtVHRUNDlNbXJ6OGFTXzRCR29GTHItckZUNEJpSE9pWjVHcEZhX0lPRjk2bFh4eU5GUHhCZEhvOEx1dnVGX1piTzVYWlJEMmtOX0tDcU1ZNmdpQQ",
         "CBMiakFVX3lxTFBuVDVYQW5wMTdwZU40MmdnM3JsWkNEOVEtakphMW9ETGVjRWxlMFRwek1EUzNxU3dvbE5rcm5kUktCU0FHeTRJRzdTRUZZNDc0Mlktc1lIVmpmR1JHdDJYSldGYmdtUUdZWlE",
         "CBMiUEFVX3lxTE13cHFkZS1oNzhHUHYyNDJTdl82LWxBTG4wMV9rTFJtY0wtMEl6alRTYWliQXZRQmJLV2o3VDRRU1hmaUhrTVpDSGFuV3Ewa0Fa",
-        "CBMiakFVX3lxTE9kTlVOVllXQWY0N0Yyc3BZUERWWnU0dm5kcjc5UWZsYUFtaTdCLVNvNC1LZl8tbjd4ZVlUMjVoNElPRE52bUR0VDJUekUwbWoxNGdxTjJ5U3J6a2lnRk1TYVVQZHRaV1JPeUE"
+        "CBMiakFVX3lxTE9kTlVOVllXQWY0N0Yyc3BZUERWWnU0dm5kcjc5UWZsYUFtaTdCLVNvNC1LZl8tbjd4ZVlUMjVoNElPRE52bUR0VDJUekUwbWoxNGdxTjJ5U3J6a2lnRk1TYVVQZHRaV1JPeUE",
+        "CBMiVEFVX3lxTE1fdWVwT2JNdl9DMi1BekkweVZkNnNnUVpZSkRGblYwRHlyZkJEVEZTem5WVUVBWTY2QXB6SWhOTmpRdzJRUUdCbHNHWGQ4eG8tNWtjNQ",
+        "CBMiXEFVX3lxTE91b25sX0VCcGU2d0E3TTdvTDZ3WFZoU1ZMT2x5NWp1TlN2OEFYU0tOM2V0UDRwcWdHZEVsSnZFREV6X0ZWQUF4eGNpTEVHLW9qQzVHUnlaN2otLVRN",
+        "CBMid0FVX3lxTE9sZFVCWWZnYVJZRUV0bEdDT2swVjdvdUlxVlhnV0FFUjFDbVRvUHFvUEZkZGV4RzFOdzFTNWoyWHFZM1lITHBhMlZhYndldFpZeVRFeW13MjVGdXF1VWhGQ2hpZTBsYkJocXdPQng3MTR6RURWb2Zr"
       ],
-      "last_checked": "2026-12-06T13:50:56.529354+00:00",
+      "last_checked": "2026-12-06T21:41:28.546222+00:00",
       "initialized": true
     },
     "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&page_size=15&type=1": {
@@ -4081,7 +4081,7 @@
         "hoyolab:47628017",
         "hoyolab:47633104"
       ],
-      "last_checked": "2026-12-06T13:50:57.316908+00:00",
+      "last_checked": "2026-12-06T21:41:34.144004+00:00",
       "initialized": true
     },
     "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&page_size=15&type=2": {
@@ -4122,7 +4122,7 @@
         "hoyolab:47629509",
         "hoyolab:47643023"
       ],
-      "last_checked": "2026-12-06T13:50:57.837712+00:00",
+      "last_checked": "2026-12-06T21:41:34.518178+00:00",
       "initialized": true
     },
     "https://jp.finalfantasyxiv.com/lodestone/news/topics.xml": {
@@ -4238,7 +4238,7 @@
         "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/eaed09e82cbe3b287028b239b540eafde44352e7",
         "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/93d11516a58bdf79d5f624c1c834cf2e08a3fccd"
       ],
-      "last_checked": "2026-12-06T13:50:58.417379+00:00",
+      "last_checked": "2026-12-06T21:41:34.726122+00:00",
       "initialized": true
     },
     "https://jp.finalfantasyxiv.com/lodestone/news/news.xml": {
@@ -4426,7 +4426,7 @@
         "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/cc3043e5cd485b19b19976734d4f8d13a549b106",
         "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/news/detail/93fbe17a7e2e58b7102a268c5c134ac05bf34d14"
       ],
-      "last_checked": "2026-12-06T13:50:58.779127+00:00",
+      "last_checked": "2026-12-06T21:41:34.818205+00:00",
       "initialized": true
     },
     "ff14:https://www.4gamer.net/rss/index.xml": {
@@ -4832,15 +4832,13 @@
         "https://www.4gamer.net/games/991/G999110/20261206009/",
         "https://www.4gamer.net/games/954/G095433/20261206013/"
       ],
-      "etag": "\"141d0-661f184bd7215-gzip\"",
-      "modified": "Sun, 06 Dec 2026 06:50:02 GMT",
-      "last_checked": "2026-12-06T13:50:59.722228+00:00",
+      "etag": "\"141d0-661f77f5b3020-gzip\"",
+      "modified": "Sun, 06 Dec 2026 13:58:01 GMT",
+      "last_checked": "2026-12-06T21:41:35.932074+00:00",
       "initialized": true
     },
     "ff14:https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": {
       "seen": [
-        "https://game.watch.impress.co.jp/docs/news/2156465.html?ref=rss",
-        "https://game.watch.impress.co.jp/docs/preview/2156483.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2156295.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2154692.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/kikaku/2156517.html?ref=rss",
@@ -5238,16 +5236,17 @@
         "https://game.watch.impress.co.jp/docs/news/2161371.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/interview/2162267.html?ref=rss",
         "https://game.watch.impress.co.jp/docs/news/2161378.html?ref=rss",
-        "https://game.watch.impress.co.jp/docs/kikaku/2161272.html?ref=rss"
+        "https://game.watch.impress.co.jp/docs/kikaku/2161272.html?ref=rss",
+        "https://game.watch.impress.co.jp/docs/news/2162147.html?ref=rss",
+        "https://game.watch.impress.co.jp/docs/news/2161382.html?ref=rss"
       ],
-      "etag": "\"6b15661c-64e2\"",
-      "modified": "Sun, 06 Dec 2026 13:41:48 GMT",
-      "last_checked": "2026-12-06T13:51:00.452402+00:00",
+      "etag": "\"6b15d447-6534\"",
+      "modified": "Sun, 06 Dec 2026 21:31:51 GMT",
+      "last_checked": "2026-12-06T21:41:36.792582+00:00",
       "initialized": true
     },
     "ff14:https://www.inside-games.jp/rss20/index.rdf": {
       "seen": [
-        "https://www.inside-games.jp/article/2026/11/29/191745.html",
         "https://www.inside-games.jp/article/2026/11/29/191746.html",
         "https://www.inside-games.jp/article/2026/11/29/191747.html",
         "https://www.inside-games.jp/article/2026/11/29/191748.html",
@@ -5646,9 +5645,10 @@
         "https://www.inside-games.jp/article/2026/12/06/192186.html",
         "https://www.inside-games.jp/article/2026/12/06/192187.html",
         "https://www.inside-games.jp/article/2026/12/06/192188.html",
-        "https://www.inside-games.jp/article/2026/12/06/192189.html"
+        "https://www.inside-games.jp/article/2026/12/06/192189.html",
+        "https://www.inside-games.jp/article/2026/12/07/192190.html"
       ],
-      "last_checked": "2026-12-06T13:51:01.460475+00:00",
+      "last_checked": "2026-12-06T21:41:37.830926+00:00",
       "initialized": true
     },
     "ff14:https://www.gamespark.jp/rss20/index.rdf": {
@@ -6054,7 +6054,7 @@
         "http://www.gamespark.jp/article/2026/12/06/175745.html",
         "http://www.gamespark.jp/article/2026/12/06/175746.html"
       ],
-      "last_checked": "2026-12-06T13:51:02.268108+00:00",
+      "last_checked": "2026-12-06T21:41:38.819363+00:00",
       "initialized": true
     },
     "ff14:https://automaton-media.com/feed/": {
@@ -6462,12 +6462,11 @@
       ],
       "etag": "W/\"b32ffc35b98cbfa8618f27503374ca0c\"",
       "modified": "Sun, 06 Dec 2026 10:27:52 GMT",
-      "last_checked": "2026-12-06T13:51:02.338852+00:00",
+      "last_checked": "2026-12-06T21:41:39.036984+00:00",
       "initialized": true
     },
     "ff14:https://news.denfaminicogamer.jp/feed": {
       "seen": [
-        "https://news.denfaminicogamer.jp/news/2611253c",
         "https://news.denfaminicogamer.jp/news/2611253f",
         "https://news.denfaminicogamer.jp/news/2611262o",
         "https://news.denfaminicogamer.jp/news/2611262m",
@@ -6866,11 +6865,12 @@
         "https://news.denfaminicogamer.jp/news/261206m",
         "https://news.denfaminicogamer.jp/news/261206n",
         "https://news.denfaminicogamer.jp/news/261206o",
-        "https://news.denfaminicogamer.jp/news/261206p"
+        "https://news.denfaminicogamer.jp/news/261206p",
+        "https://news.denfaminicogamer.jp/news/261206q"
       ],
-      "etag": "W/\"c1a4beb3ab959ea1583a57eecd751392\"",
-      "modified": "Sun, 06 Dec 2026 13:02:33 GMT",
-      "last_checked": "2026-12-06T13:51:03.726452+00:00",
+      "etag": "W/\"c9e68642cfeab9c70a4956c9b92f5445\"",
+      "modified": "Sun, 06 Dec 2026 14:35:14 GMT",
+      "last_checked": "2026-12-06T21:41:40.764981+00:00",
       "initialized": true
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCpx2BZg8ABgaDV50sGJtWAg": {
@@ -6940,15 +6940,11 @@
         "yt:video:LnM5Zm3J25I",
         "yt:video:CxufvYXzJi0"
       ],
-      "last_checked": "2026-12-06T13:51:03.799212+00:00",
+      "last_checked": "2026-12-06T21:41:40.880587+00:00",
       "initialized": true
     },
     "https://news.google.com/rss/search?q=%22%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BCXIV%22%20OR%20%22FF14%22&hl=ja&gl=JP&ceid=JP:ja": {
       "seen": [
-        "CBMiakFVX3lxTFBiVjBWWUg1V0EtU3JmZjNxX09KT2xMVGZwYVRwcFRCa1ItczlaR1c5T0tkTXB2MjBldXp0MWZ3M244NGI0dm1sTVRlYlNPWXJIaU5LOExaOWQ1S2JubHBnVk9hemdkWTJHU2c",
-        "CBMiakFVX3lxTE5Cd1JHbWZKUl9ySHJBcE9rMXR4NzRobXFrTFBNd3VwYjB6Rm5EMjI1WTVsZE1XN3FkOEQyNW1zNUNLY0poM2UyVUFIOVpPNTJxMTJVOVJEZWJkRTN2a3dlSzN2NWRoTnF2UVE",
-        "CBMiakFVX3lxTFB0YldLT0lPalZSYkstckZoXzNGbEVkZkNHMTYyQkxfX1BQSE5RT2lJeXd5eGhiUUUzdDJCRUh2eHF4Y2NtRmpNRUpzNmFOLWFNUUZwS0FjM0NWY0RtRXp2SUR5UklPOXpKZFE",
-        "CBMiakFVX3lxTE4waFM2LUtjNE9lWjc3RS1HcVBmcEtFQkxoSll2RENTaWpyU1ZxQ1NtQTRhbjlDQzJoeU5HdmsyTXpfSTJwQ1J6U3d0TGxKTXBvdzcxOUU4VVBuQ3JFV3p1enJEY1JJalBiUnc",
         "CBMiakFVX3lxTE9aWFhCZ093MmppZVZJV0xaZWNOTDlzNDZWRXVITzhwWFhIUXkyQks2X2hEYnRhY0h4Q0pfcWZJcjhBYnJnNnlIZVBudXdKRTFJd3Y5c2YtV0RQS3hFbkJyU1hMWGJqN3VPeUE",
         "CBMiakFVX3lxTE93czhodjhhT1dzSFhwNWtPSmlYbm5UdEhuU1FjWTZxdTNRUi16bmpUeXdfQjFYSU9wN0J4a2d0WTBscWVEcnN6alN3RVF4ZHFjWmo3dGplR3hpUENaZFBHQzlad1ZvdG5BSVE",
         "CBMiakFVX3lxTFBrU0dSeV9ONzI0cENjbDhocS1VNVZwUk9aQnFYY0NzU3NzMTFhSUxIaFlBNmtocFNmSjUwOTlBYm5NUHFNbl95Ukx6NTdYeUdTQmk3UnpEZTZIcGhHdk4wLTFtanJxZ0N6clE",
@@ -7344,9 +7340,13 @@
         "CBMiWkFVX3lxTE1rR2VwSVlRMXBFbmx3cVROSllieHJLclZvREhjc2pYQklVVnB2aXdpZjdneGhUX2R6RW1HcjhMN3haaVFmSjJydG9pbGZYaUdLLU9wclZGaTIxUQ",
         "CBMiWkFVX3lxTE9kdTE2VGRaSEhUSzVxZlJyTmxmRHI2dkcwdXBtbzZURWhENTRIQ3I4ZVVMSTdlRnZrSlBFQnBJOERqSW9FQVdsMXBjeXdDa0U4RW92VXZXSGtEZw",
         "CBMiZEFVX3lxTE56ejBBcUx6b1ZwN0hhNnZ5YTM2bUJHblI4NDFoa3ctM0J1RWxJZnpNNmNoLWoxN1FjdVRJaHlkbzEzOGcwdTE1QUU3Rng2ZERMdExtZmV1TFZNbnluUllucUh6VWM",
-        "CBMiZEFVX3lxTE56aHQtR3JIYllGckhaZGRIU0lUX3d0VWs3Znl2eWVETGdseC1uNkFrUWFoSVQ2S2RKRXRzQVlYWlNOYVVvdFlCSVBCWUkzQ1V3ekFRaVdoRG5RS1l5bFhfY08yUEk"
+        "CBMiZEFVX3lxTE56aHQtR3JIYllGckhaZGRIU0lUX3d0VWs3Znl2eWVETGdseC1uNkFrUWFoSVQ2S2RKRXRzQVlYWlNOYVVvdFlCSVBCWUkzQ1V3ekFRaVdoRG5RS1l5bFhfY08yUEk",
+        "CBMiS0FVX3lxTFB2VkRMXy1ZbjBRdkdwOWVNem9NZjF4bTRiSTVjTHpEelV2S0dSdkZZRU41R0VQenI1NkRCODZTU0ZSUXlrdEhlcDRZNA",
+        "CBMiS0FVX3lxTE1fWEFmWkcyR1JUODY2R0lrV0ZlblRaYmpGY1dIdVppMllKSnljREhsZVN6bW1OOHNxSTNaWWJVaXYxMDZEVTU4SHVqYw",
+        "CBMihgFBVV95cUxOenlJeHpfLTNqS1h0NTBvTF9fSUdPU2toc095Z25DSHNpMTFOVjZCU1ZUeXRqdy1wVTZLSWZuUkdPb1dzckFSeEFlVm1RanlrWjlSc05jdHFoTlVVdERuTXNrN1Jzbi1yOHRZQThHcW9CRUlQVG51NkEwUmxESXJHcEVqNGxnUQ",
+        "CBMiakFVX3lxTE5OTENSdTF4X0pTNDMyaEh0Q0o1YVRIU3haYjMzS3dmeEk5ZTFnSm5oWG5NNU9wQWZlYVhZTkx4Q2VGbnZ2QnQzbkZJWjliRTJUV29EQi1RT0Y4czJXLTlLeElMbUwtalpTZHc"
       ],
-      "last_checked": "2026-12-06T13:51:04.360214+00:00",
+      "last_checked": "2026-12-06T21:41:41.344334+00:00",
       "initialized": true
     }
   },
@@ -7389,7 +7389,9 @@
       "source": "FF14公式 / Lodestone トピックス",
       "username": "ファイナルファンタジーXIV ニュース",
       "webhook_env": "DISCORD_WEBHOOK_URL_FF14",
-      "notified": []
+      "notified": [
+        72
+      ]
     },
     "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/479290132698ed3804031f11a016a46d516db018": {
       "title": "「モグモグ★コレクション ～天文に至る路 Part2～」12月1日（火）スタート！",
@@ -7411,36 +7413,6 @@
       "webhook_env": "DISCORD_WEBHOOK_URL_FF14",
       "notified": []
     },
-    "recurring:式輿防衛戦（週制限リセット）:14": {
-      "title": "式輿防衛戦（週制限リセット）",
-      "url": "https://zenless.hoyoverse.com/ja-jp/",
-      "start": 1795982400.0,
-      "end": 1796587200.0,
-      "source": "ゲーム内スケジュール",
-      "username": "ゼンレスゾーンゼロ ニュース",
-      "webhook_env": "DISCORD_WEBHOOK_URL_ZZZ",
-      "hours_before": [
-        24
-      ],
-      "notified": [
-        24
-      ]
-    },
-    "recurring:零号ホロウ（週制限リセット）:14": {
-      "title": "零号ホロウ（週制限リセット）",
-      "url": "https://zenless.hoyoverse.com/ja-jp/",
-      "start": 1795982400.0,
-      "end": 1796587200.0,
-      "source": "ゲーム内スケジュール",
-      "username": "ゼンレスゾーンゼロ ニュース",
-      "webhook_env": "DISCORD_WEBHOOK_URL_ZZZ",
-      "hours_before": [
-        24
-      ],
-      "notified": [
-        24
-      ]
-    },
     "tag:jp.finalfantasyxiv.com,2023-04-01:/lodestone/lodestone/topics/detail/d7e2ea535f5f4064952bcd93d0e284de48d2c20b": {
       "title": "マウント「でぶ黒チョコボ」が当たる！Xフォロー＆RPキャンペーン 第2弾実施！",
       "url": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/d7e2ea535f5f4064952bcd93d0e284de48d2c20b",
@@ -7459,6 +7431,32 @@
       "source": "FF14公式 / Lodestone トピックス",
       "username": "ファイナルファンタジーXIV ニュース",
       "webhook_env": "DISCORD_WEBHOOK_URL_FF14",
+      "notified": []
+    },
+    "recurring:式輿防衛戦（週制限リセット）:15": {
+      "title": "式輿防衛戦（週制限リセット）",
+      "url": "https://zenless.hoyoverse.com/ja-jp/",
+      "start": 1796587200.0,
+      "end": 1797192000.0,
+      "source": "ゲーム内スケジュール",
+      "username": "ゼンレスゾーンゼロ ニュース",
+      "webhook_env": "DISCORD_WEBHOOK_URL_ZZZ",
+      "hours_before": [
+        24
+      ],
+      "notified": []
+    },
+    "recurring:零号ホロウ（週制限リセット）:15": {
+      "title": "零号ホロウ（週制限リセット）",
+      "url": "https://zenless.hoyoverse.com/ja-jp/",
+      "start": 1796587200.0,
+      "end": 1797192000.0,
+      "source": "ゲーム内スケジュール",
+      "username": "ゼンレスゾーンゼロ ニュース",
+      "webhook_env": "DISCORD_WEBHOOK_URL_ZZZ",
+      "hours_before": [
+        24
+      ],
       "notified": []
     }
   },
@@ -7549,6 +7547,6 @@
   },
   "event_list_posted": {
     "DISCORD_WEBHOOK_URL_FF14": "2026-12-06",
-    "DISCORD_WEBHOOK_URL_ZZZ": "2026-12-06"
+    "DISCORD_WEBHOOK_URL_ZZZ": "2026-12-07"
   }
 }
